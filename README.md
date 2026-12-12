@@ -1,16 +1,16 @@
-## Hi there 👋
+# Ciao, sono Andrea 👋
 
-<!--
-**AndreaZignani/AndreaZignani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Laureando in **Fisica** all'Università di Milano-Bicocca e studente del **Master in Data Science, Analytics e Agenti AI** di start2impact.
+Voglio usare i dati per aiutare le aziende a prendere decisioni migliori. Il mio obiettivo è diventare **Data Scientist**.
 
-Here are some ideas to get you started:
+- 🎓 Tesi: Reinforcement Learning classico e su computer quantistici a confronto
+- 🔍 Cerco una posizione da Junior Data Analyst / Data Scientist (Milano, Bergamo o remoto)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Strumenti
+Python (pandas, NumPy, Matplotlib, Plotly) · SQL (PostgreSQL) · Excel · Tableau · Looker Studio · Jupyter · Git
+
+## Progetti in evidenza
+- [Analisi SQL sullo sviluppo sostenibile](https://github.com/AndreaZignani/progetto-sql-sviluppo-sostenibile) — confronto tra Paesi su rinnovabili, CO2, sanità e istruzione con PostgreSQL
+
+## Contatti
+[LinkedIn](https://linkedin.com/in/TUO-URL) · [start2impact](https://account.start2impact.it/profile/andrea-zignani)
