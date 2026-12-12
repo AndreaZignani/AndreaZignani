@@ -3,7 +3,7 @@
 Laureando in **Fisica** all'Università di Milano-Bicocca e studente del **Master in Data Science, Analytics e Agenti AI** di start2impact.
 Voglio usare i dati per aiutare le aziende a prendere decisioni migliori. Il mio obiettivo è diventare **Data Scientist**.
 
-- 🎓 Tesi: Reinforcement Learning classico e su computer quantistici a confronto
+- 🎓 Tesi: Hybrid/Quantum Reinforcement Learning
 - 🔍 Cerco una posizione da Junior Data Analyst / Data Scientist (Milano, Bergamo o remoto)
 
 ## Strumenti
